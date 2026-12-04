@@ -1095,7 +1095,28 @@
                         lang={currentLang}
                     />
                 </a>
-                <a href={LINK.credits}>
+                <a href="https://gaiawindwave90.github.io/gm-extensions">
+                    <LocalizedText
+                        text="Extensions"
+                        key="home.footer.sections.website.extensions"
+                        lang={currentLang}
+                    />
+                </a>
+              <a href="https://gaiawindwave90.github.io/GaiaMod-Docs/">
+                    <LocalizedText
+                        text="Documents"
+                        key="home.footer.sections.website.documents"
+                        lang={currentLang}
+                    />
+                </a>
+             <a href="https://potentiamod.github.io/scratch2/">
+                    <LocalizedText
+                        text="Scratch 2"
+                        key="home.footer.sections.website.scratch2"
+                        lang={currentLang}
+                    />
+                </a>
+            <a href={LINK.credits}>
                     <LocalizedText
                         text="Credits"
                         key="home.footer.sections.website.credits"
