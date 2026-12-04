@@ -50,7 +50,7 @@ commitsHistory: "https://api.github.com/repos/GaiaMod-Main/GaiaMod-Home/commits"
         /**
          * GaiaMod's project uploading guidelines
          */
-        projects: `${PUBLIC_STUDIO_URL}/GaiaMod-Guidelines/PROJECTS`
+        projects: `${PUBLIC_STUDIO_URL}/PenguinMod-Guidelines/PROJECTS`
     },
 	
 
@@ -121,5 +121,5 @@ commitsHistory: "https://api.github.com/repos/GaiaMod-Main/GaiaMod-Home/commits"
     /**
      * The admin panel for pm projects api
      */
-    adminPanel: "https://gaiamod-main.github.io/GaiaMod-Home/panel"
+    adminPanel: "https://penguinmod.com/panel"
 }
