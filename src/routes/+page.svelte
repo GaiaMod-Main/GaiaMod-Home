@@ -453,6 +453,9 @@
                 />
             </Button>
             <Button label="GitHub" link={LINK.github} />
+            <Button label="Extensions" link="https://gaiawindwave90.github.io/gm-extensions" />
+            <Button label="Scratch 2" link="https://potentiamod.github.io/scratch2/" />
+            <Button label="Documents" link="https://gaiawindwave90.github.io/GaiaMod-Docs/" />
         </div>
     {/if}
 
@@ -1092,27 +1095,6 @@
                     <LocalizedText
                         text="Editor"
                         key="home.footer.sections.website.editor"
-                        lang={currentLang}
-                    />
-                </a>
-                <a href="https://gaiawindwave90.github.io/gm-extensions">
-                    <LocalizedText
-                        text="Extensions"
-                        key="home.footer.sections.website.extensions"
-                        lang={currentLang}
-                    />
-                </a>
-              <a href="https://gaiawindwave90.github.io/GaiaMod-Docs/">
-                    <LocalizedText
-                        text="Documents"
-                        key="home.footer.sections.website.documents"
-                        lang={currentLang}
-                    />
-                </a>
-             <a href="https://potentiamod.github.io/scratch2/">
-                    <LocalizedText
-                        text="Scratch 2"
-                        key="home.footer.sections.website.scratch2"
                         lang={currentLang}
                     />
                 </a>
